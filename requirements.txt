@@ -1,0 +1,5 @@
+# The official Model Context Protocol Python SDK (includes FastMCP + the
+# streamable-http transport). Pinned to a version that ships streamable-http and
+# @mcp.custom_route. TODO: VERIFY this version resolves in your build; bump if a
+# newer minor is required for the transport/custom_route API used in server.py.
+mcp>=1.9.0
